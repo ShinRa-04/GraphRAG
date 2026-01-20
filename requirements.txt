@@ -1,0 +1,9 @@
+fastapi==0.128.0
+uvicorn==0.40.0
+pydantic==2.12.5
+python-dotenv==1.2.1
+neo4j==6.0.3
+langchain-neo4j==0.7.0
+langchain-google-genai==4.1.3
+google-genai==1.57.0
+tqdm==4.67.1
